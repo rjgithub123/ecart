@@ -1,38 +1,145 @@
-.App {
+/* General Theme */
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  color: #f1f5f9;
+  scroll-behavior: smooth;
+}
+
+a {
+  text-decoration: none;
+  color: #f1f5f9;
+  transition: 0.3s;
+}
+
+a:hover {
+  color: #38bdf8;
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(15, 23, 42, 0.9);
+  padding: 1rem 3rem;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.logo {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #38bdf8;
+}
+
+nav a {
+  margin: 0 15px;
+  font-weight: 500;
+}
+
+/* Hero */
+.hero {
   text-align: center;
+  padding: 6rem 2rem;
+  background: linear-gradient(135deg, #1e3a8a, #0ea5e9);
+  color: white;
+  animation: fadeIn 1.5s ease-in;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.cta-btn {
+  margin-top: 1rem;
+  background: #38bdf8;
+  border: none;
+  padding: 0.8rem 1.8rem;
+  border-radius: 25px;
+  cursor: pointer;
+  color: white;
+  font-weight: bold;
+  transition: 0.3s;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.cta-btn:hover {
+  background: #0ea5e9;
+  transform: scale(1.05);
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+/* About Section */
+.about {
+  padding: 4rem 2rem;
+  text-align: center;
+  background: #1e293b;
+  animation: slideUp 1s ease-in;
+}
+
+/* Contact Section */
+.contact {
+  padding: 4rem 2rem;
+  text-align: center;
+  background: #1e3a8a;
+}
+
+.contact form {
   display: flex;
   flex-direction: column;
   align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+  gap: 1rem;
+  max-width: 500px;
+  margin: auto;
+}
+
+.contact input,
+.contact textarea {
+  width: 100%;
+  padding: 0.8rem;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+}
+
+.contact button {
+  background: #38bdf8;
+  padding: 0.8rem 1.5rem;
+  border: none;
   color: white;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: 0.3s;
 }
 
-.App-link {
-  color: #61dafb;
+.contact button:hover {
+  background: #0ea5e9;
 }
 
-@keyframes App-logo-spin {
+/* Footer */
+.footer {
+  text-align: center;
+  padding: 1rem;
+  background: #0f172a;
+}
+
+/* Animations */
+@keyframes fadeIn {
   from {
-    transform: rotate(0deg);
+    opacity: 0;
+    transform: translateY(-30px);
   }
   to {
-    transform: rotate(360deg);
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
   }
 }

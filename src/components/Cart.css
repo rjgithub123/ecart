@@ -1,0 +1,30 @@
+.cart-container {
+  background: white;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.15);
+  position: sticky;
+  top: 20px;
+}
+
+.cart-container h4 {
+  font-weight: bold;
+  color: #764ba2;
+}
+
+.list-group-item {
+  border: none;
+  padding: 10px 0;
+}
+
+.list-group-item button {
+  border-radius: 50px;
+  font-size: 0.9rem;
+  padding: 5px 10px;
+}
+
+.cart-total {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #333;
+}
